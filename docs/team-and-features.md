@@ -2,15 +2,15 @@
 
 Fill this in during Week 1. Commit it. Don't change owners later.
 
-**Section:** ____  **Squad ID:** ____  **Repo name:** `wad-____-campuskart`
+**Section:** CSE-B  **Squad ID:** B-01  **Repo name:** `wad-b01-campuskart`
 
 ## Squad of 3 (leave the Squad of 2 table empty)
 
 | Feature | Owner (name, roll number) | Week 1 page |
 | --- | --- | --- |
-| F1 · Catalogue | | `web/products.html` |
-| F2 · Cart & Checkout | | `web/cart.html` |
-| F3 · Orders | | `web/orders.html` |
+| F1 · Catalogue | Chittala Satya Venkata Durga Karthik, 25071A0580 | `web/products.html` |
+| F2 · Cart & Checkout | Dilli Sahith Reddy, 25071A0583 | `web/cart.html` |
+| F3 · Orders | Yarlagadda Poojitha, 25071A05E1 | `web/orders.html` |
 | Home page (`web/index.html`) | everyone, together | |
 
 ## Squad of 2 (A-25 and D-01 only: leave the Squad of 3 table empty)
